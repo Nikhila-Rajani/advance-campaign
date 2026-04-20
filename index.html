@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Frontend Task – Advance Campaign</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ===== SIDEBAR ===== -->
+  <aside class="sidebar">
+    <div class="sidebar-top">
+      <div class="logo">
+        <span class="logo-icon">
+          <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><rect x="1" y="1" width="7" height="7" rx="1.5" fill="#4F6FFF"/><rect x="10" y="1" width="7" height="7" rx="1.5" fill="#4F6FFF" opacity=".5"/><rect x="1" y="10" width="7" height="7" rx="1.5" fill="#4F6FFF" opacity=".5"/><rect x="10" y="10" width="7" height="7" rx="1.5" fill="#4F6FFF"/></svg>
+        </span>
+        <span class="logo-text">Frontend Task</span>
+      </div>
+      <button class="sidebar-icon-btn" title="Help">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+      </button>
+    </div>
+
+    <nav class="sidebar-nav">
+      <a href="#" class="nav-item active">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+        Campaign
+      </a>
+    </nav>
+
+    <div class="sidebar-footer">
+      <div class="user-card">
+        <div class="user-avatar">
+          <img src="https://i.pravatar.cc/40?img=11" alt="John Doe" />
+          <span class="status-dot"></span>
+        </div>
+        <div class="user-info">
+          <span class="user-name">John Doe</span>
+          <span class="user-role">Admin</span>
+        </div>
+        <button class="logout-btn" title="Logout">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg>
+        </button>
+      </div>
+      <div class="user-email-row">
+        <span class="label">Email</span>
+        <span class="user-email">johndoe@gmail.com</span>
+      </div>
+      <div class="theme-toggle">
+        <button class="theme-btn active" id="lightBtn">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+          Light
+        </button>
+        <button class="theme-btn" id="darkBtn">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          Dark
+        </button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- ===== MAIN ===== -->
+  <div class="main-wrapper">
+
+    <!-- Top Header -->
+    <header class="top-header">
+      <div class="breadcrumb">
+        <a href="#" class="breadcrumb-link">Campaign</a>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+        <span class="breadcrumb-current">Advance Campaign</span>
+      </div>
+      <div class="header-user">
+        <div class="header-user-info">
+          <span class="header-user-name">John Doe</span>
+          <span class="header-user-role">Admin</span>
+        </div>
+        <div class="header-avatar">
+          <img src="https://i.pravatar.cc/40?img=11" alt="John Doe" />
+          <span class="header-status-dot"></span>
+        </div>
+      </div>
+    </header>
+
+    <!-- Tab Bar -->
+    <div class="tab-bar">
+      <div class="tab active">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg>
+        Define Target Audience
+      </div>
+      <svg class="tab-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+      <div class="tab">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+        Sender Profiles
+      </div>
+      <svg class="tab-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+      <div class="tab">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="3"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/><path d="M4.93 4.93a10 10 0 0 0 0 14.14"/></svg>
+        Settings
+      </div>
+      <svg class="tab-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+      <div class="tab">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+        Stats
+      </div>
+    </div>
+
+    <!-- ======================== PAGE CONTENT ======================== -->
+    <div class="page-content">
+
+      <!-- ======= PAGE 1: Campaign Type ======= -->
+      <div class="page" id="page-1">
+        <div class="section-card">
+          <div class="section-header">
+            <div class="section-header-left">
+              <div class="step-circle pending"></div>
+              <span class="section-title">Choose Import Method</span>
+            </div>
+            <button class="collapse-btn open" data-target="section-p1">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="18 15 12 9 6 15"/></svg>
+            </button>
+          </div>
+          <div class="section-body" id="section-p1">
+            <div class="method-cards" id="methodCards">
+              <div class="method-card" data-method="linkedin">
+                <div class="method-card-icon">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="2" y="2" width="20" height="20" rx="3"/><line x1="8" y1="10" x2="8" y2="17"/><line x1="8" y1="7" x2="8" y2="7.5"/><path d="M12 17v-5"/><path d="M16 17v-3a2 2 0 0 0-4 0"/></svg>
+                </div>
+                <div class="method-card-check"><svg width="11" height="11" viewBox="0 0 12 12" fill="none"><path d="M2 6l3 3 5-5" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+                <div class="method-card-title">LinkedIn<br>Search</div>
+                <div class="method-card-desc">(Basic, Sales Nav, Post, Group or Event URL)</div>
+              </div>
+              <div class="method-card" data-method="csv">
+                <div class="method-card-icon">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                </div>
+                <div class="method-card-check"><svg width="11" height="11" viewBox="0 0 12 12" fill="none"><path d="M2 6l3 3 5-5" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+                <div class="method-card-title">Upload<br>CSV File</div>
+                <div class="method-card-desc">Upload LinkedIn profiles via CSV. <a href="#" class="inline-link">Download Sample</a></div>
+              </div>
+              <div class="method-card" data-method="lookalike">
+                <div class="method-card-icon">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="9" cy="7" r="4"/><path d="M3 21v-2a4 4 0 0 1 4-4h4"/><circle cx="17" cy="17" r="4"/><line x1="21" y1="21" x2="18.5" y2="18.5"/></svg>
+                </div>
+                <div class="method-card-check"><svg width="11" height="11" viewBox="0 0 12 12" fill="none"><path d="M2 6l3 3 5-5" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+                <div class="method-card-title">Lead<br>Lists</div>
+                <div class="method-card-desc">Use Lead Finder to find audience.</div>
+              </div>
+              <div class="method-card" data-method="webhook">
+                <div class="method-card-icon">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M18 20V10"/><path d="M12 20V4"/><path d="M6 20v-6"/></svg>
+                </div>
+                <div class="method-card-check"><svg width="11" height="11" viewBox="0 0 12 12" fill="none"><path d="M2 6l3 3 5-5" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+                <div class="method-card-title">Inbound<br>Webhook</div>
+                <div class="method-card-desc">Sync leads from zapier, n8n make in real time</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="page-footer">
+          <button class="btn-primary" id="p1Next" disabled>Next</button>
+        </div>
+      </div>
+
+      <!-- ======= PAGE 2: Selected Campaign Type (LinkedIn) ======= -->
+      <div class="page hidden" id="page-2">
+        <div class="section-card completed-section">
+          <div class="section-header">
+            <div class="section-header-left">
+              <div class="step-circle done">
+                <svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M2 6l3 3 5-5" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <span class="section-title">Choose Import Method</span>
+            </div>
+            <button class="collapse-btn open" data-target="section-p2-top">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="18 15 12 9 6 15"/></svg>
+            </button>
+          </div>
+          <div class="section-body" id="section-p2-top">
+            <div class="method-cards readonly">
+              <div class="method-card selected" data-method="linkedin">
+                <div class="method-card-icon">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="2" y="2" width="20" height="20" rx="3"/><line x1="8" y1="10" x2="8" y2="17"/><line x1="8" y1="7" x2="8" y2="7.5"/><path d="M12 17v-5"/><path d="M16 17v-3a2 2 0 0 0-4 0"/></svg>
+                </div>
+                <div class="method-card-check active"><svg width="11" height="11" viewBox="0 0 12 12" fill="none"><path d="M2 6l3 3 5-5" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+                <div class="method-card-title">LinkedIn<br>Search</div>
+                <div class="method-card-desc">(Basic, Sales Nav, Post, Group or Event URL)</div>
+              </div>
+              <div class="method-card muted" data-method="csv">
+                <div class="method-card-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg></div>
+                <div class="method-card-check"><svg width="11" height="11" viewBox="0 0 12 12" fill="none"><path d="M2 6l3 3 5-5" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+                <div class="method-card-title">Upload<br>CSV File</div>
+                <div class="method-card-desc">Upload LinkedIn profiles via CSV. <a href="#" class="inline-link">Download Sample</a></div>
+              </div>
+              <div class="method-card muted" data-method="lookalike">
+                <div class="method-card-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="9" cy="7" r="4"/><path d="M3 21v-2a4 4 0 0 1 4-4h4"/><circle cx="17" cy="17" r="4"/><line x1="21" y1="21" x2="18.5" y2="18.5"/></svg></div>
+                <div class="method-card-check"><svg width="11" height="11" viewBox="0 0 12 12" fill="none"><path d="M2 6l3 3 5-5" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+                <div class="method-card-title">Lookalike<br>Audience</div>
+                <div class="method-card-desc">Use Lead Finder to find audience.</div>
+              </div>
+              <div class="method-card muted" data-method="webhook">
+                <div class="method-card-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M18 20V10"/><path d="M12 20V4"/><path d="M6 20v-6"/></svg></div>
+                <div class="method-card-check"><svg width="11" height="11" viewBox="0 0 12 12" fill="none"><path d="M2 6l3 3 5-5" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+                <div class="method-card-title">Inbound<br>Webhook</div>
+                <div class="method-card-desc">Sync leads from zapier, n8n make in real time</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Paste LinkedIn Search URL section -->
+        <div class="section-card" >
+          <div class="section-header">
+            <div class="section-header-left">
+              <div class="step-circle pending"></div>
+              <span class="section-title">Paste LinkedIn Search URL</span>
+            </div>
+            <button class="collapse-btn open" data-target="section-p2-url">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="18 15 12 9 6 15"/></svg>
+            </button>
+          </div>
+          <div class="section-body" id="section-p2-url">
+            <div class="url-input-card">
+              <div class="url-input-header">
+                <div class="url-input-header-left">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                  <span>Find your target audience with <a href="#" class="inline-link">LinkedIn Search</a> or <a href="#" class="inline-link">Sales Navigator</a> or <a href="#" class="inline-link">Post URL</a> or <a href="#" class="inline-link">Group URL</a></span>
+                </div>
+                <a href="#" class="search-guide-link">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+                  Search Guide
+                </a>
+              </div>
+              <div class="url-input-row">
+                <input type="text" class="url-input" id="linkedinUrl" placeholder="https://www.linkedin.com/search/results/people/?keywords=" />
+                <button class="btn-validate" id="validateBtn">Validate</button>
+              </div>
+              <div class="url-hint">
+                <svg width="8" height="8" viewBox="0 0 8 8"><circle cx="4" cy="4" r="4" fill="#4F6FFF"/></svg>
+                Paste the search URL directly from LinkedIn
+              </div>
+              <div class="url-error hidden" id="urlError">Please enter a valid LinkedIn URL.</div>
+              <div class="url-success hidden" id="urlSuccess">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                URL validated successfully!
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="page-footer">
+          <button class="btn-secondary" onclick="goToPage(1)">Back</button>
+          <button class="btn-primary" id="p2Next">Next</button>
+        </div>
+      </div>
+
+      <!-- ======= PAGE 3: Upload CSV ======= -->
+      <div class="page hidden" id="page-3">
+        <div class="section-card completed-section">
+          <div class="section-header">
+            <div class="section-header-left">
+              <div class="step-circle done">
+                <svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M2 6l3 3 5-5" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <span class="section-title">Choose Import Method</span>
+              <span class="step-badge">Step 1 of 2</span>
+            </div>
+            <button class="collapse-btn open" data-target="section-p3-top">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="18 15 12 9 6 15"/></svg>
+            </button>
+          </div>
+          <div class="section-body" id="section-p3-top">
+            <div class="method-cards readonly">
+              <div class="method-card muted" data-method="linkedin">
+                <div class="method-card-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="2" y="2" width="20" height="20" rx="3"/><line x1="8" y1="10" x2="8" y2="17"/><line x1="8" y1="7" x2="8" y2="7.5"/><path d="M12 17v-5"/><path d="M16 17v-3a2 2 0 0 0-4 0"/></svg></div>
+                <div class="method-card-check"><svg width="11" height="11" viewBox="0 0 12 12" fill="none"><path d="M2 6l3 3 5-5" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+                <div class="method-card-title">LinkedIn<br>Search</div>
+                <div class="method-card-desc">(Basic, Sales Nav, Post, Group or Event URL)</div>
+              </div>
+              <div class="method-card selected" data-method="csv">
+                <div class="method-card-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg></div>
+                <div class="method-card-check active"><svg width="11" height="11" viewBox="0 0 12 12" fill="none"><path d="M2 6l3 3 5-5" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+                <div class="method-card-title">Upload<br>CSV File</div>
+                <div class="method-card-desc">Upload LinkedIn profiles via CSV. <a href="#" class="inline-link">Download Sample</a></div>
+              </div>
+              <div class="method-card muted" data-method="lookalike">
+                <div class="method-card-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="9" cy="7" r="4"/><path d="M3 21v-2a4 4 0 0 1 4-4h4"/><circle cx="17" cy="17" r="4"/><line x1="21" y1="21" x2="18.5" y2="18.5"/></svg></div>
+                <div class="method-card-check"><svg width="11" height="11" viewBox="0 0 12 12" fill="none"><path d="M2 6l3 3 5-5" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+                <div class="method-card-title">Lookalike<br>Audience</div>
+                <div class="method-card-desc">Upload your best profiles, let AI find their lookalikes.</div>
+              </div>
+              <div class="method-card muted" data-method="webhook">
+                <div class="method-card-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M18 20V10"/><path d="M12 20V4"/><path d="M6 20v-6"/></svg></div>
+                <div class="method-card-check"><svg width="11" height="11" viewBox="0 0 12 12" fill="none"><path d="M2 6l3 3 5-5" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+                <div class="method-card-title">Inbound<br>Webhook</div>
+                <div class="method-card-desc">Sync leads from zapier, n8n make in real time</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Upload CSV File section -->
+        <div class="section-card" >
+          <div class="section-header">
+            <div class="section-header-left">
+              <div class="step-circle pending"></div>
+              <span class="section-title">Upload CSV File</span>
+              <span class="step-badge">Step 1 of 2</span>
+            </div>
+            <button class="collapse-btn open" data-target="section-p3-upload">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="18 15 12 9 6 15"/></svg>
+            </button>
+          </div>
+          <div class="section-body" id="section-p3-upload">
+            <div class="dropzone">
+              <div class="dropzone-content">
+                <div class="dropzone-icon">
+                  <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#4F6FFF" stroke-width="1.8"><polyline points="16 16 12 12 8 16"/><line x1="12" y1="12" x2="12" y2="21"/><path d="M20.39 18.39A5 5 0 0 0 18 9h-1.26A8 8 0 1 0 3 16.3"/></svg>
+                </div>
+                <div class="dropzone-text">
+                  <span class="dropzone-primary">Drag a File or click a <span class="inline-link">browse</span></span>
+                  <span class="dropzone-secondary">File with up to 100 rows works best</span>
+                </div>
+              </div>
+            </div>
+            <div class="download-sample">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="8 12 12 16 16 12"/><line x1="12" y1="8" x2="12" y2="16"/></svg>
+              <a href="#" class="inline-link">Download a sample file</a>
+            </div>
+          </div>
+        </div>
+        <div class="page-footer">
+          <button class="btn-secondary" onclick="goToPage(1)">Back</button>
+          <button class="btn-primary" id="p3Next" onclick="goToPage(4)">Next</button>
+        </div>
+      </div>
+
+      <!-- ======= PAGE 4: Mapping Screen ======= -->
+      <div class="page hidden" id="page-4">
+        <!-- Completed top section -->
+        <div class="section-card completed-section">
+          <div class="section-header">
+            <div class="section-header-left">
+              <div class="step-circle done"><svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M2 6l3 3 5-5" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+              <span class="section-title">Upload CSV file Selected</span>
+              <span class="step-badge">Step 1 of 2</span>
+            </div>
+            <button class="collapse-btn open" data-target="section-p4-top">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="18 15 12 9 6 15"/></svg>
+            </button>
+          </div>
+          <div class="section-body collapsed" id="section-p4-top"></div>
+        </div>
+
+        <!-- Map Properties section -->
+        <div class="section-card" >
+          <div class="section-header">
+            <div class="section-header-left">
+              <div class="step-circle done"><svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M2 6l3 3 5-5" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+              <span class="section-title">Upload CSV File</span>
+              <span class="step-badge">Step 1 of 2</span>
+            </div>
+            <button class="collapse-btn open" data-target="section-p4-map">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="18 15 12 9 6 15"/></svg>
+            </button>
+          </div>
+          <div class="section-body" id="section-p4-map">
+            <div class="map-properties-wrapper">
+              <div class="map-properties-card">
+                <div class="map-properties-header">
+                  <div>
+                    <h3 class="map-title">Map Properties</h3>
+                    <p class="map-subtitle">
+                      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                      Make sure file includes contact name and phone number
+                    </p>
+                  </div>
+                  <button class="delete-btn" title="Delete">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polyline points="3 6 5 6 21 6"/><path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"/><path d="M10 11v6"/><path d="M14 11v6"/><path d="M9 6V4h6v2"/></svg>
+                  </button>
+                </div>
+                <div class="map-table-header">
+                  <span>Contact Field</span>
+                  <span>CSV Column</span>
+                </div>
+                <div class="map-rows" id="mapRows">
+                  <div class="map-row">
+                    <div class="map-field">
+                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg>
+                      Full name
+                    </div>
+                    <div class="map-csv">
+                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                      <select class="map-select"><option>Full name (35)</option><option>First name (3)</option><option>Last name (12)</option></select>
+                    </div>
+                  </div>
+                  <div class="map-row">
+                    <div class="map-field"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg>First name</div>
+                    <div class="map-csv"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><select class="map-select"><option>First name (3)</option><option>Full name (35)</option><option>Last name (12)</option></select></div>
+                  </div>
+                  <div class="map-row">
+                    <div class="map-field"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg>Last name</div>
+                    <div class="map-csv"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><select class="map-select"><option>Last name (12)</option><option>Full name (35)</option><option>First name (3)</option></select></div>
+                  </div>
+                  <div class="map-row">
+                    <div class="map-field"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>Company Name</div>
+                    <div class="map-csv"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg><select class="map-select"><option>Company Name (36)</option><option>Full name (35)</option></select></div>
+                  </div>
+                  <div class="map-row">
+                    <div class="map-field"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Position</div>
+                    <div class="map-csv"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><select class="map-select"><option>Position (25)</option><option>Full name (35)</option></select></div>
+                  </div>
+                  <div class="map-row">
+                    <div class="map-field"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>Headline</div>
+                    <div class="map-csv"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg><select class="map-select"><option>Headline (25)</option><option>Full name (35)</option></select></div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Unmapped Works panel -->
+              <div class="unmapped-panel">
+                <h4 class="unmapped-title">Unmapped Works</h4>
+                <div class="unmapped-search">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+                  <input type="text" placeholder="Search" class="unmapped-search-input" id="unmappedSearch" />
+                </div>
+                <div class="unmapped-list" id="unmappedList">
+                  <div class="unmapped-item" draggable="true" data-field="Location">
+                    <div class="unmapped-item-left">
+                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/></svg>
+                      Location (9)
+                    </div>
+                    <span class="unmapped-count">3</span>
+                  </div>
+                  <div class="unmapped-item" draggable="true" data-field="Industry">
+                    <div class="unmapped-item-left">
+                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/></svg>
+                      Industry (3)
+                    </div>
+                    <span class="unmapped-count">3</span>
+                  </div>
+                  <div class="unmapped-item" draggable="true" data-field="Notes">
+                    <div class="unmapped-item-left">
+                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/></svg>
+                      Notes (9)
+                    </div>
+                    <span class="unmapped-count">9</span>
+                  </div>
+                </div>
+                <button class="clear-matched-btn" id="clearMatchedBtn">Clear All Matched</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="page-footer">
+          <button class="btn-secondary" onclick="goToPage(3)">Back</button>
+          <button class="btn-primary" id="p4Next">Next</button>
+        </div>
+      </div>
+
+      <!-- ======= PAGE 5: Selected Lookalikes Audience ======= -->
+      <div class="page hidden" id="page-5">
+        <div class="section-card">
+          <div class="section-header">
+            <div class="section-header-left">
+              <div class="step-circle done"><svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M2 6l3 3 5-5" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+              <span class="section-title">Choose Import Method</span>
+            </div>
+            <button class="collapse-btn open" data-target="section-p5-top">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="18 15 12 9 6 15"/></svg>
+            </button>
+          </div>
+          <div class="section-body" id="section-p5-top">
+            <div class="method-cards readonly">
+              <div class="method-card muted" data-method="linkedin">
+                <div class="method-card-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="2" y="2" width="20" height="20" rx="3"/><line x1="8" y1="10" x2="8" y2="17"/><line x1="8" y1="7" x2="8" y2="7.5"/><path d="M12 17v-5"/><path d="M16 17v-3a2 2 0 0 0-4 0"/></svg></div>
+                <div class="method-card-check"><svg width="11" height="11" viewBox="0 0 12 12" fill="none"><path d="M2 6l3 3 5-5" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+                <div class="method-card-title">LinkedIn<br>Search</div>
+                <div class="method-card-desc">(Basic, Sales Nav, Post, Group or Event URL)</div>
+              </div>
+              <div class="method-card muted" data-method="csv">
+                <div class="method-card-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg></div>
+                <div class="method-card-check"><svg width="11" height="11" viewBox="0 0 12 12" fill="none"><path d="M2 6l3 3 5-5" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+                <div class="method-card-title">Upload<br>CSV File</div>
+                <div class="method-card-desc">Upload LinkedIn profiles via CSV. <a href="#" class="inline-link">Download Sample</a></div>
+              </div>
+              <div class="method-card selected" data-method="lookalike">
+                <div class="method-card-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="9" cy="7" r="4"/><path d="M3 21v-2a4 4 0 0 1 4-4h4"/><circle cx="17" cy="17" r="4"/><line x1="21" y1="21" x2="18.5" y2="18.5"/></svg></div>
+                <div class="method-card-check active"><svg width="11" height="11" viewBox="0 0 12 12" fill="none"><path d="M2 6l3 3 5-5" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+                <div class="method-card-title">Lookalike<br>Audience</div>
+                <div class="method-card-desc">Use Lead Finder to find audience.</div>
+              </div>
+              <div class="method-card muted" data-method="webhook">
+                <div class="method-card-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M18 20V10"/><path d="M12 20V4"/><path d="M6 20v-6"/></svg></div>
+                <div class="method-card-check"><svg width="11" height="11" viewBox="0 0 12 12" fill="none"><path d="M2 6l3 3 5-5" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+                <div class="method-card-title">Inbound<br>Webhook</div>
+                <div class="method-card-desc">Sync leads from zapier, n8n make in real time</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="page-footer">
+          <button class="btn-secondary" onclick="goToPage(1)">Back</button>
+          <button class="btn-primary" id="p5Next">Next</button>
+        </div>
+      </div>
+
+    </div><!-- /page-content -->
+  </div><!-- /main-wrapper -->
+
+  <script src="app.js"></script>
+</body>
+</html>
